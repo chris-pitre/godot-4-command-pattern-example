@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://c814jrk8syghu"]
+
+[ext_resource type="Script" uid="uid://gcnfuyksg5fk" path="res://scenes/actors/actor.gd" id="1_vpdwn"]
+[ext_resource type="Texture2D" uid="uid://c6iscq32kucng" path="res://assets/icon.svg" id="2_k3bm4"]
+
+[node name="Actor" type="Node2D" unique_id=788619022]
+script = ExtResource("1_vpdwn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=389752721]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_k3bm4")

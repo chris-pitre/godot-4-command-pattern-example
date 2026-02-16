@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://46ma5ut6d5xa"]
+
+[ext_resource type="PackedScene" uid="uid://c814jrk8syghu" path="res://scenes/actors/actor.tscn" id="1_05ln3"]
+[ext_resource type="Script" uid="uid://bfcisoqino86f" path="res://scripts/components/example_enemy_input_component.gd" id="2_84eqd"]
+
+[node name="ExampleEnemyActor" unique_id=788619022 instance=ExtResource("1_05ln3")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=389752721]
+modulate = Color(1, 0, 0, 1)
+
+[node name="ExampleEnemyInputComponent" type="Node2D" parent="." index="1" unique_id=1032144976 node_paths=PackedStringArray("actor")]
+script = ExtResource("2_84eqd")
+actor = NodePath("..")
+metadata/_custom_type_script = "uid://bfcisoqino86f"

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Grid" format=3 uid="uid://cimcugacllg1j"]
+
+[ext_resource type="Script" uid="uid://bpgxa24x2tli5" path="res://scripts/grid/grid.gd" id="1_fxve6"]
+
+[resource]
+script = ExtResource("1_fxve6")
+tile_size = 64
+grid_size = Vector2(18, 10)
+metadata/_custom_type_script = "uid://bpgxa24x2tli5"
